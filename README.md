@@ -133,20 +133,17 @@ Run using **VS Code Live Server**.
 
 ## 📸 Screenshots
 
-```md
-
-<img width="1920" height="931" alt="homepage" src="https://github.com/user-attachments/assets/48195389-e27e-4314-9bcd-60cdbd6a102c" />
 
 
-<img width="1604" height="938" alt="menupage" src="https://github.com/user-attachments/assets/efa120fc-8f54-4676-b09d-45186e52efcb" />
+<img width="1917" height="912" alt="contactpage" src="https://github.com/user-attachments/assets/cfbe3fd2-999e-4c0e-92b3-10cf748ab5dd" />
+<img width="1920" height="931" alt="cartpage" src="https://github.com/user-attachments/assets/b5fc4b01-14d1-4e88-be8c-6ae7b4b810cf" />
+<img width="1604" height="938" alt="menupage" src="https://github.com/user-attachments/assets/aab62a47-c246-4ac0-b4ef-553080f28de9" />
+<img width="1896" height="908" alt="aboutpage" src="https://github.com/user-attachments/assets/7e28cc41-337c-4f9c-9cb3-ad00632bd7a9" />
+<img width="1920" height="931" alt="homepage" src="https://github.com/user-attachments/assets/2188ba13-6fbc-4a91-ab84-3099c500828c" />
 
-<img width="1920" height="931" alt="cartpage" src="https://github.com/user-attachments/assets/1f741ef6-7c6d-4bbd-8781-00c516e9c937" />
 
-<img width="1917" height="912" alt="contactpage" src="https://github.com/user-attachments/assets/6aa97ed1-37ce-43c1-8638-eeabc212a068" />
 
-<img width="1896" height="908" alt="aboutpage" src="https://github.com/user-attachments/assets/d8765853-ec73-499a-bf7e-505660b1606f" />
 
-```
 
 ---
 
